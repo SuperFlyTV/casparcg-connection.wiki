@@ -1,0 +1,1 @@
+Full API documentation: [https://superflytv.github.io/casparcg-connection/](https://superflytv.github.io/casparcg-connection/)
