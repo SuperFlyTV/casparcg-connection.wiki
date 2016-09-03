@@ -1,0 +1,1 @@
+The CasparCG object implements ConnectionOptions. 
